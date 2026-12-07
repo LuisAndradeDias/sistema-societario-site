@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2563eb"/>
+      <stop offset="0.55" stop-color="#1d3352"/>
+      <stop offset="1" stop-color="#0d1a2d"/>
+    </linearGradient>
+    <linearGradient id="letra" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dbe6ff"/>
+    </linearGradient>
+    <linearGradient id="ouro" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fde68a"/>
+      <stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#fundo)"/>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="4"/>
+  <!-- sombra do S -->
+  <path d="M176 78 C 160 56, 96 54, 88 88 C 80 122, 172 116, 170 158 C 168 198, 100 204, 78 176"
+        fill="none" stroke="#000000" stroke-opacity="0.28" stroke-width="34" stroke-linecap="round" transform="translate(4 7)"/>
+  <!-- S -->
+  <path d="M176 78 C 160 56, 96 54, 88 88 C 80 122, 172 116, 170 158 C 168 198, 100 204, 78 176"
+        fill="none" stroke="url(#letra)" stroke-width="34" stroke-linecap="round"/>
+  <!-- acentos dourados -->
+  <circle cx="186" cy="182" r="15" fill="url(#ouro)"/>
+  <circle cx="70" cy="74" r="9" fill="url(#ouro)" opacity="0.9"/>
+</svg>

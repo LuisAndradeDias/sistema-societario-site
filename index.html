@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sistema Societário — versão</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<meta name="robots" content="noindex">
+<style>
+  :root { --navy: #14243b; --acao: #2563eb; --tx: #172033; --tx-2: #64748b; --bd: #e2e8f0; --bg: #f5f7fa;
+          --fonte: Inter, "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; font-family: var(--fonte); color: var(--tx); background: var(--bg);
+         display: flex; align-items: center; justify-content: center; padding: 24px; }
+  main { width: 100%; max-width: 520px; background: #fff; border: 1px solid var(--bd); border-radius: 14px;
+         box-shadow: 0 10px 30px rgba(20, 36, 59, .08); overflow: hidden; }
+  header { background: var(--navy); color: #fff; padding: 22px 26px; display: flex; gap: 14px; align-items: center; }
+  header img { width: 48px; height: 48px; border-radius: 10px; }
+  header h1 { margin: 0; font-size: 20px; font-weight: 650; }
+  header p { margin: 2px 0 0; font-size: 13px; opacity: .75; }
+  section { padding: 24px 26px 28px; }
+  .rotulo { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--tx-2); }
+  .versao { font-size: 40px; font-weight: 700; margin: 4px 0 2px; color: var(--navy); }
+  .data { color: var(--tx-2); font-size: 14px; }
+  h2 { font-size: 14px; margin: 22px 0 8px; }
+  ul { margin: 0; padding-left: 20px; font-size: 14px; line-height: 1.55; }
+  .baixar { display: inline-block; margin-top: 22px; background: var(--acao); color: #fff; text-decoration: none;
+            padding: 11px 18px; border-radius: 8px; font-weight: 600; font-size: 14px; }
+  .nota { margin-top: 22px; font-size: 13px; color: var(--tx-2); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="logo.svg" alt="">
+    <div><h1>Sistema Societário</h1><p>Abertura · Alteração · Transformação · CNPJ</p></div>
+  </header>
+  <section>
+    <div class="rotulo">Versão atual</div>
+    <div class="versao" id="versao">—</div>
+    <div class="data" id="data"></div>
+    <div id="novidades"></div>
+    <div id="acao"></div>
+  </section>
+</main>
+<script>
+  const el = (id) => document.getElementById(id);
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  fetch("versao.json", { cache: "no-store" }).then((r) => r.json()).then((v) => {
+    el("versao").textContent = v.versao;
+    el("data").textContent = v.data ? "Publicada em " + v.data : "";
+    if ((v.novidades || []).length)
+      el("novidades").innerHTML = "<h2>Novidades</h2><ul>" + v.novidades.map((n) => "<li>" + esc(n) + "</li>").join("") + "</ul>";
+    el("acao").innerHTML = v.download
+      ? '<a class="baixar" href="' + esc(v.download) + '" rel="noopener">Baixar a versão ' + esc(v.versao) + "</a>"
+      : '<p class="nota">Para receber o instalador desta versão, fale com o responsável pelo sistema no escritório.</p>';
+  }).catch(() => { el("versao").textContent = "indisponível"; });
+</script>
+</body>
+</html>
