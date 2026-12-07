@@ -2,9 +2,7 @@
   "versao": "1.1",
   "data": "07/12/2026",
   "novidades": [
-    "Versão de teste do aviso de atualização.",
-    "Correção: a tela inicial abre normalmente mesmo com rascunhos salvos.",
-    "O navegador não guarda mais páginas antigas do sistema."
+    "Versão de teste do aviso de atualização (sem mudanças no sistema)."
   ],
   "download": "https://drive.google.com/drive/folders/1mnNawiUnr3X6VAVQJvvYLJrBJB_nl-XT"
 }
