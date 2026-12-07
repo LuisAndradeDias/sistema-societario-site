@@ -1,8 +1,10 @@
 {
-  "versao": "1.2",
+  "versao": "1.3",
   "data": "07/12/2026",
   "novidades": [
-    "Versão de teste do aviso de atualização (sem mudanças no sistema)."
+    "Alteração contratual: na conferência, o objeto social é montado pelas descrições dos CNAEs (descrição 1; descrição 2; …) e acompanha as mudanças dos CNAEs.",
+    "Quando o objeto social final difere do contrato registrado, a alteração inclui automaticamente a deliberação do novo Objeto Social, com a codificação CNAE.",
+    "O instalador fecha o sistema aberto antes de atualizar (corrige o erro de acesso negado)."
   ],
   "download": "https://drive.google.com/drive/folders/1mnNawiUnr3X6VAVQJvvYLJrBJB_nl-XT"
 }
