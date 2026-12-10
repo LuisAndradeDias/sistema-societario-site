@@ -1,12 +1,13 @@
 {
-  "versao": "1.3.1",
-  "data": "07/12/2026",
+  "versao": "1.4",
+  "data": "10/12/2026",
   "novidades": [
-    "Revisão: botão “Ajustar” em cada pendência, que leva direto ao campo a corrigir.",
-    "CNAEs: colar vários códigos de uma vez e listas de CNAEs na nova tela Configurações (acrescentam sem substituir nem repetir).",
-    "Alteração: dados completados depois na conferência valem também para o estado novo (não aparecem mais como alteração).",
-    "Deliberação do novo Objeto Social sem a codificação CNAE; novo endereço da sede em negrito.",
-    "Foro em maiúsculas e minúsculas, e o local da assinatura acompanha o foro."
+    "Alteração: abertura de filial (deliberação, parágrafo da filial na cláusula da sede e objeto social próprio quando as atividades forem diferentes).",
+    "A leitura do contrato identifica as filiais e busca os dados públicos pelo CNPJ da filial.",
+    "CNAEs em ordem numérica (principal primeiro), na tela e no contrato.",
+    "Correção: nomes de sócios com “DE/DA/DOS” não são mais cortados nem duplicados.",
+    "Arquivo gerado com o nome “Contrato Social <empresa> Alteração <nº>”.",
+    "Aviso claro quando a foto do documento tem resolução baixa para a leitura."
   ],
   "download": "https://drive.google.com/drive/folders/1mnNawiUnr3X6VAVQJvvYLJrBJB_nl-XT"
 }
