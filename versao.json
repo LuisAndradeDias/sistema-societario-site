@@ -1,10 +1,11 @@
 {
-  "versao": "1.5",
+  "versao": "1.6",
   "data": "17/12/2026",
   "novidades": [
-    "Abertura: modelo de contrato do segundo escritório (layout próprio: cabeçalho, quadro do sócio, faixas dos capítulos e rodapé), escolhido na revisão.",
-    "Abertura: campo para colar o texto do cliente; o Gemini separa empresa, endereço, CNAEs, sócios, capital e administração para conferência (CPF, CNPJ, documentos, e-mails e telefones não são enviados).",
-    "Abertura: objeto social preenchido automaticamente pelos CNAEs, em ordem numérica."
+    "Contrato: nacionalidade e estado civil acompanham o gênero do sócio (ex.: brasileira, solteira).",
+    "Contrato: endereço da sede em maiúsculas e objeto social em itálico, nos dois modelos.",
+    "Modelo do segundo escritório também na alteração contratual e na transformação, escolhido na revisão.",
+    "Modelo do segundo escritório: espaçamento das faixas dos capítulos ajustado."
   ],
   "download": "https://drive.google.com/drive/folders/1DZjgu2oyVHkb6Bi7aevo04DHP1DhhPyi"
 }
