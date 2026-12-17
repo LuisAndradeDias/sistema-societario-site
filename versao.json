@@ -1,13 +1,10 @@
 {
-  "versao": "1.4",
-  "data": "10/12/2026",
+  "versao": "1.5",
+  "data": "17/12/2026",
   "novidades": [
-    "Alteração: abertura de filial (deliberação, parágrafo da filial na cláusula da sede e objeto social próprio quando as atividades forem diferentes).",
-    "A leitura do contrato identifica as filiais e busca os dados públicos pelo CNPJ da filial.",
-    "CNAEs em ordem numérica (principal primeiro), na tela e no contrato.",
-    "Correção: nomes de sócios com “DE/DA/DOS” não são mais cortados nem duplicados.",
-    "Arquivo gerado com o nome “Contrato Social <empresa> Alteração <nº>”.",
-    "Aviso claro quando a foto do documento tem resolução baixa para a leitura."
+    "Abertura: modelo de contrato do segundo escritório (layout próprio: cabeçalho, quadro do sócio, faixas dos capítulos e rodapé), escolhido na revisão.",
+    "Abertura: campo para colar o texto do cliente; o Gemini separa empresa, endereço, CNAEs, sócios, capital e administração para conferência (CPF, CNPJ, documentos, e-mails e telefones não são enviados).",
+    "Abertura: objeto social preenchido automaticamente pelos CNAEs, em ordem numérica."
   ],
   "download": "https://drive.google.com/drive/folders/1DZjgu2oyVHkb6Bi7aevo04DHP1DhhPyi"
 }
